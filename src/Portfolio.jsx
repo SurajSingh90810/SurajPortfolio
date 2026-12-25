@@ -1034,7 +1034,7 @@ const Portfolio = () => {
                         Experience
                       </span>
                       <span className="text-slate-200 font-medium text-sm md:text-base">
-                        6+ months
+                        2+ Years
                       </span>
                     </div>
                   </div>
